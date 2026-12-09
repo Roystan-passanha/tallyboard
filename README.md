@@ -1,10 +1,10 @@
-# Instant Dashboard
+# Tallyboard
 
-![tests](https://github.com/Roystan-passanha/instant-dashboard/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/Roystan-passanha/tallyboard/actions/workflows/tests.yml/badge.svg)
 
 Upload an Excel or CSV file and get a dashboard. The site cleans the file, picks a starting set of charts, explains why it suggests each one, and asks a few questions so you can correct its guesses.
 
-**Live site:** https://roystan-passanha.github.io/instant-dashboard/
+**Live site:** https://roystan-passanha.github.io/tallyboard/
 
 The file is read inside the browser. Nothing is uploaded.
 
